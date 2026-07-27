@@ -848,5 +848,55 @@
     "spo2": {
       "avg": 97.0
     }
+  },
+  {
+    "date": "Montag, 27. Juli 2026",
+    "sleep": {
+      "total": "7h 21m",
+      "deep": "1h 33m",
+      "rem": "1h 45m",
+      "light": "4h 03m",
+      "awake": "0h 10m",
+      "score": 82,
+      "deep_pct": 21,
+      "rem_pct": 24,
+      "light_pct": 55
+    },
+    "body_bat": {
+      "charged": 41,
+      "drained": 0,
+      "current": 41
+    },
+    "rhr": {
+      "value": 51,
+      "avg7": 51
+    },
+    "stress": {
+      "avg": 25,
+      "rest": "–"
+    },
+    "weight": {
+      "kg": 73.6,
+      "bmi": 24.0,
+      "fat_pct": 18.8,
+      "muscle_kg": 56.8,
+      "muscle_pct": 77.2,
+      "bone_mass": 2.98,
+      "water_pct": 54.0,
+      "visceral": 3
+    },
+    "steps": {
+      "total": "11.538",
+      "goal": 10000,
+      "pct": 115
+    },
+    "floors": {
+      "ascended": 0.0,
+      "goal": 10,
+      "meters": 0.0
+    },
+    "spo2": {
+      "avg": 95.0
+    }
   }
 ]
