@@ -1,51 +1,51 @@
 {
-  "date": "Mittwoch, 09. Dezember 2026",
+  "date": "Donnerstag, 10. Dezember 2026",
   "sleep": {
-    "total": "6h 46m",
-    "deep": "1h 30m",
-    "rem": "1h 10m",
-    "light": "4h 06m",
-    "awake": "0h 16m",
-    "score": 73,
-    "deep_pct": 22,
-    "rem_pct": 17,
-    "light_pct": 61
+    "total": "7h 51m",
+    "deep": "1h 52m",
+    "rem": "2h 00m",
+    "light": "3h 59m",
+    "awake": "0h 01m",
+    "score": 95,
+    "deep_pct": 24,
+    "rem_pct": 25,
+    "light_pct": 51
   },
   "body_bat": {
-    "charged": 33,
-    "drained": 19,
-    "current": 33
+    "charged": 53,
+    "drained": 11,
+    "current": 53
   },
   "rhr": {
-    "value": 56,
-    "avg7": 56
+    "value": 53,
+    "avg7": 53
   },
   "stress": {
-    "avg": 31,
+    "avg": 20,
     "rest": "–"
   },
   "weight": {
-    "kg": 76.0,
-    "bmi": 24.8,
-    "fat_pct": 19.9,
-    "muscle_kg": 57.9,
-    "muscle_pct": 76.2,
-    "bone_mass": 3.04,
+    "kg": 75.5,
+    "bmi": 24.6,
+    "fat_pct": 19.7,
+    "muscle_kg": 57.6,
+    "muscle_pct": 76.3,
+    "bone_mass": 3.02,
     "water_pct": 53.6,
     "visceral": 3
   },
   "steps": {
-    "total": "13.094",
+    "total": "15.608",
     "goal": 10000,
-    "pct": 131
+    "pct": 156
   },
   "floors": {
-    "ascended": 62.0,
+    "ascended": 23.7,
     "goal": 10,
-    "meters": 189.0
+    "meters": 72.3
   },
   "spo2": {
-    "avg": 97.0
+    "avg": 96.0
   },
   "activities": []
 }
